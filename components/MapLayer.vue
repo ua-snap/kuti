@@ -125,8 +125,8 @@ a {
 
 .swatch-inventory {
   @extend %swatch-base;
-  background-color: #cccccc;
-  border: 3px solid black;
+  background-color: rgba(128, 0, 128, 0.6);
+  border: 1px solid #4b004b;
 }
 
 .line-road {
